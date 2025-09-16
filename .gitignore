@@ -1,0 +1,18 @@
+# Compiled files
+*.o
+*.exe
+*.class
+*.jar
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Logs
+*.log
+
+# OS or editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
